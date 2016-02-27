@@ -39,12 +39,16 @@ The Koch character drop-down lets the user select which up to which character to
 The Favor New is a checkbox that 25% of the time takes one of the last 4 Koch characters to reinforce the more newly learned characters.
 
 ## Custom String
-When the user selects Custom, the characters are taken from the Custom String. Repeated characters will make the character more likely.
+When the user selects Custom, the characters are taken from the Custom String. Repeated characters will make the character more likely. Use <BT>, <SK>, and <AR> for these prosigns.
 
 # Context Menu
-## Reset Defaults
-## Prosign Key Assignment
-## About
+Right click in the form area to bring up the context menu.
 
-# Prosigns
-## Prosigns in Custom String
+## Reset Defaults
+Settings are saved when Morse Trainer is closed. Use Reset Defaults to delete the current configuration file, create a new default file, and apply them.
+
+## Prosign Key Assignment
+The Prosign Key Assignment option brings up a tool dialog that lets the user specify a key which should be typed when the user hears the BT, SK, or AR prosigns. Select the appropriate text box and type the key to be used for that prosign.
+
+## About
+The About menu option brings up the About dialog with the license information.
