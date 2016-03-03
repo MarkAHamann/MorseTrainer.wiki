@@ -23,8 +23,10 @@ The duration in seconds of the sending can be set via the slider at all times or
 ## Start Delay
 The start delay in seconds of the sending can be set via the slider or text box while not sending. This delay allows the user to prepare to start listening.
 
-## Stop Delay
+## Timed Stop Delay/Paper
 The stop delay in seconds of the sending can be set via the slider or text box while not sending. This delay allows the user to enter the final few characters heard before the analysis is done.
+
+Paper is used when the user wants to listen and record on paper, and then enter the string. The start/stop will show "Copied" and the user presses it when the user has completed copying the string into the trainer.
 
 ## Volume
 The volume of the sending can be set via the slider at all times or text box while not sending. 
