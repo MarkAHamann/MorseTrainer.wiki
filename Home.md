@@ -7,6 +7,8 @@ This section describes how to use the Morse Trainer interface.
 ## Start/Stop Button
 The Start/Stop button is used to start and stop a training session. The Morse Trainer will send words of 2-7 characters\. While the Morse Trainer is sending, the user enters the characters heard on the keyboard. These characters will appear in the Analysis box. At the end, the sent characters are compared to the characters the user entered and an analysis report is created.
 
+If the button says "Copied", then the user has used the Paper mode. The user may copy the values from paper to the analysis window and then press Copied to go to analysis.
+
 ## Frequency
 The frequency of the tone in Hertz can be set via the slider at all times or text box while not sending.
 
